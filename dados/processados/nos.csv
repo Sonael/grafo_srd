@@ -1,0 +1,1041 @@
+id,tipo,nome
+classe:barbaro,classe,Bárbaro
+classe:bardo,classe,Bardo
+classe:clerigo,classe,Clérigo
+classe:druida,classe,Druida
+classe:guerreiro,classe,Guerreiro
+classe:monge,classe,Monge
+classe:paladino,classe,Paladino
+classe:patrulheiro,classe,Patrulheiro
+classe:ladino,classe,Ladino
+classe:feiticeiro,classe,Feiticeiro
+classe:bruxo,classe,Bruxo
+classe:mago,classe,Mago
+magia:respingo acido,magia,Respingo Ácido
+escola:conjuracao,escola,conjuração
+efeito:dano,efeito,dano
+tipo_de_dano:acid,tipo_de_dano,ácido
+salvaguarda:destreza,salvaguarda,destreza
+magia:toque arrepiante,magia,Toque Arrepiante
+escola:necromancia,escola,necromancia
+tipo_de_dano:necrotic,tipo_de_dano,necrótico
+magia:luzes dancantes,magia,Luzes Dançantes
+escola:evocacao,escola,evocação
+efeito:utilidade,efeito,utilidade
+magia:arte druidica,magia,Arte Druídica
+escola:transmutacao,escola,transmutação
+magia:rajada mistica,magia,Rajada Mística
+tipo_de_dano:force,tipo_de_dano,força
+magia:raio de fogo,magia,Raio de Fogo
+tipo_de_dano:fire,tipo_de_dano,fogo
+magia:orientacao,magia,Orientação
+escola:adivinhacao,escola,adivinhação
+efeito:buff,efeito,buff
+magia:luz,magia,Luz
+magia:maos magicas,magia,Mãos Mágicas
+magia:reparar,magia,Reparar
+magia:mensagem,magia,Mensagem
+magia:ilusao menor,magia,Ilusão Menor
+escola:ilusao,escola,ilusão
+magia:borrifo venenoso,magia,Borrifo Venenoso
+tipo_de_dano:poison,tipo_de_dano,veneno
+salvaguarda:constituicao,salvaguarda,constituicao
+magia:prestidigitacao,magia,Prestidigitação
+magia:criar chamas,magia,Criar Chamas
+magia:raio de gelo,magia,Raio de Gelo
+tipo_de_dano:cold,tipo_de_dano,frio
+magia:resistencia,magia,Resistência
+escola:abjuracao,escola,abjuração
+magia:chama sagrada,magia,Chama Sagrada
+tipo_de_dano:radiant,tipo_de_dano,radiante
+magia:bordao mistico,magia,Bordão Místico
+magia:toque chocante,magia,Toque Chocante
+tipo_de_dano:lightning,tipo_de_dano,elétrico
+magia:poupar os moribundos,magia,Poupar os Moribundos
+magia:taumaturgia,magia,Taumaturgia
+magia:golpe certeiro,magia,Golpe Certeiro
+magia:zombaria viciosa,magia,Zombaria Viciosa
+escola:encantamento,escola,encantamento
+tipo_de_dano:psychic,tipo_de_dano,psíquico
+salvaguarda:sabedoria,salvaguarda,sabedoria
+magia:alarme,magia,Alarme
+magia:amizade animal,magia,Amizade Animal
+efeito:condicao,efeito,condicao
+salvaguarda:inteligencia,salvaguarda,inteligencia
+condicao:enfeiticado,condicao,enfeitiçado
+magia:perdicao,magia,Perdição
+salvaguarda:carisma,salvaguarda,carisma
+magia:bencao,magia,Bênção
+magia:maos flamejantes,magia,Mãos Flamejantes
+magia:enfeiticar pessoa,magia,Enfeitiçar Pessoa
+magia:leque cromatico,magia,Leque Cromático
+efeito:pool,efeito,pool
+magia:comando,magia,Comando
+condicao:caido,condicao,caído
+magia:compreender idiomas,magia,Compreender Idiomas
+magia:criar ou destruir agua,magia,Criar ou Destruir Água
+magia:curar ferimentos,magia,Curar Ferimentos
+efeito:cura,efeito,cura
+magia:detectar o bem e o mal,magia,Detectar o Bem e o Mal
+magia:detectar magia,magia,Detectar Magia
+magia:detectar veneno e doenca,magia,Detectar Veneno e Doença
+magia:disfarcar-se,magia,Disfarçar-se
+magia:favor divino,magia,Favor Divino
+magia:constricao,magia,Constrição
+salvaguarda:forca,salvaguarda,forca
+condicao:contido,condicao,contido
+magia:recuo acelerado,magia,Recuo Acelerado
+magia:fogo das fadas,magia,Fogo das Fadas
+condicao:invisivel,condicao,invisível
+magia:vitalidade falsa,magia,Vitalidade Falsa
+magia:queda suave,magia,Queda Suave
+magia:convocar familiar,magia,Convocar Familiar
+efeito:invocacao,efeito,invocacao
+magia:disco flutuante,magia,Disco Flutuante
+magia:nuvem de nevoa,magia,Nuvem de Névoa
+magia:bom fruto,magia,Bom Fruto
+magia:area escorregadia,magia,Área Escorregadia
+magia:raio guia,magia,Raio Guia
+magia:palavra curativa,magia,Palavra Curativa
+magia:repreensao infernal,magia,Repreensão Infernal
+magia:heroismo,magia,Heroísmo
+magia:riso histerico,magia,Riso Histérico
+magia:marca do cacador,magia,Marca do Caçador
+magia:identificacao,magia,Identificação
+magia:escrita ilusoria,magia,Escrita Ilusória
+magia:infligir ferimentos,magia,Infligir Ferimentos
+magia:salto,magia,Salto
+magia:passos longos,magia,Passos Longos
+magia:armadura arcana,magia,Armadura Arcana
+magia:misseis magicos,magia,Mísseis Mágicos
+magia:protecao contra o bem e o mal,magia,Proteção contra o Bem e o Mal
+magia:purificar alimentos,magia,Purificar Alimentos
+magia:santuario,magia,Santuário
+magia:escudo arcano,magia,Escudo Arcano
+magia:escudo da fe,magia,Escudo da Fé
+magia:imagem silenciosa,magia,Imagem Silenciosa
+magia:sono,magia,Sono
+magia:falar com animais,magia,Falar com Animais
+magia:onda trovejante,magia,Onda Trovejante
+tipo_de_dano:thunder,tipo_de_dano,trovão
+magia:servo invisivel,magia,Servo Invisível
+magia:flecha acida,magia,Flecha Ácida
+magia:auxilio,magia,Auxílio
+magia:alterar-se,magia,Alterar-se
+magia:mensageiro animal,magia,Mensageiro Animal
+magia:tranca arcana,magia,Tranca Arcana
+magia:aura magica do arcanista,magia,Aura Mágica do Arcanista
+magia:augurio,magia,Augúrio
+magia:pele de arvore,magia,Pele de Árvore
+magia:cegueira/surdez,magia,Cegueira/Surdez
+condicao:cego,condicao,cego
+magia:nublar,magia,Nublar
+magia:destruicao marcante,magia,Destruição Marcante
+magia:acalmar emocoes,magia,Acalmar Emoções
+magia:chama continua,magia,Chama Contínua
+magia:escuridao,magia,Escuridão
+magia:visao no escuro,magia,Visão no Escuro
+magia:detectar pensamentos,magia,Detectar Pensamentos
+magia:aprimorar habilidade,magia,Aprimorar Habilidade
+magia:aumentar/reduzir,magia,Aumentar/Reduzir
+magia:fascinar,magia,Fascinar
+magia:encontrar montaria,magia,Encontrar Montaria
+magia:encontrar armadilhas,magia,Encontrar Armadilhas
+magia:lamina flamejante,magia,Lâmina Flamejante
+magia:esfera flamejante,magia,Esfera Flamejante
+magia:repouso tranquilo,magia,Repouso Tranquilo
+magia:lufada de vento,magia,Lufada de Vento
+condicao:empurrado,condicao,empurrado
+magia:esquentar metal,magia,Esquentar Metal
+magia:imobilizar pessoa,magia,Imobilizar Pessoa
+condicao:paralisado,condicao,paralisado
+magia:invisibilidade,magia,Invisibilidade
+magia:arrombar,magia,Arrombar
+magia:restauracao menor,magia,Restauração Menor
+magia:levitacao,magia,Levitação
+magia:localizar animais ou plantas,magia,Localizar Animais ou Plantas
+magia:localizar objeto,magia,Localizar Objeto
+magia:boca encantada,magia,Boca Encantada
+magia:arma magica,magia,Arma Mágica
+magia:imagem espelhada,magia,Imagem Espelhada
+magia:passo nebuloso,magia,Passo Nebuloso
+magia:raio lunar,magia,Raio Lunar
+magia:passos sem pegadas,magia,Passos sem Pegadas
+magia:oracao de cura,magia,Oração de Cura
+magia:protecao contra veneno,magia,Proteção contra Veneno
+magia:raio do enfraquecimento,magia,Raio do Enfraquecimento
+magia:truque de corda,magia,Truque de Corda
+magia:raio ardente,magia,Raio Ardente
+magia:ver o invisivel,magia,Ver o Invisível
+magia:despedacar,magia,Despedaçar
+magia:silencio,magia,Silêncio
+magia:patas de aranha,magia,Patas de Aranha
+magia:crescer espinhos,magia,Crescer Espinhos
+tipo_de_dano:piercing,tipo_de_dano,perfurante
+magia:arma espiritual,magia,Arma Espiritual
+magia:sugestao,magia,Sugestão
+magia:vinculo protetor,magia,Vínculo Protetor
+magia:teia,magia,Teia
+magia:zona da verdade,magia,Zona da Verdade
+magia:animar mortos,magia,Animar Mortos
+magia:sinal de esperanca,magia,Sinal de Esperança
+magia:rogar maldicao,magia,Rogar Maldição
+condicao:amaldicoado,condicao,amaldiçoado
+magia:piscar,magia,Piscar
+magia:convocar relampago,magia,Convocar Relâmpago
+magia:clarividencia,magia,Clarividência
+magia:conjurar animais,magia,Conjurar Animais
+magia:contramagica,magia,Contramágica
+magia:criar alimentos e agua,magia,Criar Alimentos e Água
+magia:luz do dia,magia,Luz do Dia
+magia:dissipar magia,magia,Dissipar Magia
+magia:medo,magia,Medo
+condicao:amedrontado,condicao,amedrontado
+magia:bola de fogo,magia,Bola de Fogo
+magia:voo,magia,Voo
+magia:forma gasosa,magia,Forma Gasosa
+magia:glifo de protecao,magia,Glifo de Proteção
+magia:velocidade,magia,Velocidade
+magia:padrao hipnotico,magia,Padrão Hipnótico
+magia:relampago,magia,Relâmpago
+magia:circulo magico,magia,Círculo Mágico
+magia:imagem maior,magia,Imagem Maior
+magia:palavra curativa em massa,magia,Palavra Curativa em Massa
+magia:fundir-se as rochas,magia,Fundir-se às Rochas
+magia:indetectavel,magia,Indetectável
+magia:montaria fantasma,magia,Montaria Fantasma
+magia:ampliar plantas,magia,Ampliar Plantas
+magia:protecao contra energia,magia,Proteção contra Energia
+magia:remover maldicao,magia,Remover Maldição
+magia:revivificar,magia,Revivificar
+magia:enviar mensagem,magia,Enviar Mensagem
+magia:tempestade de granizo,magia,Tempestade de Granizo
+magia:lentidao,magia,Lentidão
+magia:falar com os mortos,magia,Falar com os Mortos
+magia:falar com plantas,magia,Falar com Plantas
+magia:espiritos guardioes,magia,Espíritos Guardiões
+magia:nevoa fetida,magia,Névoa Fétida
+condicao:envenenado,condicao,envenenado
+magia:cabana minuscula,magia,Cabana Minúscula
+magia:idiomas,magia,Idiomas
+magia:toque vampirico,magia,Toque Vampírico
+magia:respirar na agua,magia,Respirar na Água
+magia:caminhar sobre as aguas,magia,Caminhar sobre as Águas
+magia:muralha de vento,magia,Muralha de Vento
+tipo_de_dano:bludgeoning,tipo_de_dano,concussão
+magia:olho arcano,magia,Olho Arcano
+magia:banimento,magia,Banimento
+condicao:incapacitado,condicao,incapacitado
+magia:tentaculos negros,magia,Tentáculos Negros
+magia:praga,magia,Praga
+magia:compulsao,magia,Compulsão
+magia:confusao,magia,Confusão
+magia:conjurar elementais menores,magia,Conjurar Elementais Menores
+magia:conjurar seres da floresta,magia,Conjurar Seres da Floresta
+magia:controlar a agua,magia,Controlar a Água
+magia:protecao contra a morte,magia,Proteção contra a Morte
+magia:porta dimensional,magia,Porta Dimensional
+magia:adivinhacao,magia,Adivinhação
+magia:dominar besta,magia,Dominar Besta
+magia:fabricar,magia,Fabricar
+magia:cao fiel,magia,Cão Fiel
+magia:escudo de fogo,magia,Escudo de Fogo
+magia:movimentacao livre,magia,Movimentação Livre
+magia:inseto gigante,magia,Inseto Gigante
+magia:invisibilidade maior,magia,Invisibilidade Maior
+magia:guardiao da fe,magia,Guardião da Fé
+magia:terreno alucinogeno,magia,Terreno Alucinógeno
+magia:tempestade de gelo,magia,Tempestade de Gelo
+magia:localizar criatura,magia,Localizar Criatura
+magia:assassino fantasmagorico,magia,Assassino Fantasmagórico
+magia:metamorfose,magia,Metamorfose
+condicao:transformado,condicao,transformado
+magia:santuario particular,magia,Santuário Particular
+magia:esfera resiliente,magia,Esfera Resiliente
+magia:bau secreto,magia,Baú Secreto
+magia:moldar rochas,magia,Moldar Rochas
+magia:pele de pedra,magia,Pele de Pedra
+magia:muralha de fogo,magia,Muralha de Fogo
+magia:animar objetos,magia,Animar Objetos
+magia:concha antivida,magia,Concha Antivida
+magia:mao arcana,magia,Mão Arcana
+magia:despertar,magia,Despertar
+magia:nevoa mortal,magia,Névoa Mortal
+magia:comunhao,magia,Comunhão
+magia:comunhao com a natureza,magia,Comunhão com a Natureza
+magia:cone de frio,magia,Cone de Frio
+magia:conjurar elemental,magia,Conjurar Elemental
+magia:contato extraplanar,magia,Contato Extraplanar
+magia:contagio,magia,Contágio
+magia:criacao,magia,Criação
+magia:dissipar o bem e o mal,magia,Dissipar o Bem e o Mal
+magia:dominar pessoa,magia,Dominar Pessoa
+magia:sonho,magia,Sonho
+magia:coluna de chamas,magia,Coluna de Chamas
+magia:missao,magia,Missão
+magia:restauracao maior,magia,Restauração Maior
+magia:consagrar,magia,Consagrar
+magia:imobilizar monstro,magia,Imobilizar Monstro
+magia:praga de insetos,magia,Praga de Insetos
+magia:conhecimento lendario,magia,Conhecimento Lendário
+magia:curar ferimentos em massa,magia,Curar Ferimentos em Massa
+magia:ludibriar,magia,Ludibriar
+magia:modificar memoria,magia,Modificar Memória
+magia:criar passagem,magia,Criar Passagem
+magia:vinculo planar,magia,Vínculo Planar
+magia:reviver os mortos,magia,Reviver os Mortos
+magia:reencarnacao,magia,Reencarnação
+magia:videncia,magia,Vidência
+magia:semelhanca,magia,Semelhança
+magia:telecinesia,magia,Telecinésia
+magia:elo telepatico,magia,Elo Telepático
+magia:circulo de teletransporte,magia,Círculo de Teletransporte
+magia:caminhar em arvores,magia,Caminhar em Árvores
+magia:muralha de forca,magia,Muralha de Força
+magia:muralha de pedra,magia,Muralha de Pedra
+magia:barreira de laminas,magia,Barreira de Lâminas
+tipo_de_dano:slashing,tipo_de_dano,cortante
+magia:relampago em cadeia,magia,Relâmpago em Cadeia
+magia:circulo da morte,magia,Círculo da Morte
+magia:conjurar fada,magia,Conjurar Fada
+magia:contingencia,magia,Contingência
+magia:criar mortos-vivos,magia,Criar Mortos-Vivos
+magia:desintegrar,magia,Desintegrar
+magia:mau-olhado,magia,Mau-Olhado
+condicao:inconsciente,condicao,inconsciente
+magia:encontrar o caminho,magia,Encontrar o Caminho
+magia:carne para pedra,magia,Carne para Pedra
+magia:proibicao,magia,Proibição
+magia:esfera congelante,magia,Esfera Congelante
+magia:globo de invulnerabilidade,magia,Globo de Invulnerabilidade
+magia:guardas e protecoes,magia,Guardas e Proteções
+magia:ferir,magia,Ferir
+magia:cura completa,magia,Cura Completa
+magia:banquete de herois,magia,Banquete de Heróis
+magia:convocacao instantanea,magia,Convocação Instantânea
+magia:danca irresistivel,magia,Dança Irresistível
+magia:recipiente arcano,magia,Recipiente Arcano
+magia:sugestao em massa,magia,Sugestão em Massa
+magia:mover terra,magia,Mover Terra
+magia:aliado planar,magia,Aliado Planar
+magia:ilusao programada,magia,Ilusão Programada
+magia:raio solar,magia,Raio Solar
+magia:transporte pelas plantas,magia,Transporte pelas Plantas
+magia:visao da verdade,magia,Visão da Verdade
+magia:muralha de gelo,magia,Muralha de Gelo
+magia:muralha de espinhos,magia,Muralha de Espinhos
+magia:caminhar no vento,magia,Caminhar no Vento
+magia:palavra de recordacao,magia,Palavra de Recordação
+magia:espada arcana,magia,Espada Arcana
+magia:conjurar celestial,magia,Conjurar Celestial
+magia:bola de fogo controlavel,magia,Bola de Fogo Controlável
+magia:palavra divina,magia,Palavra Divina
+condicao:surdo,condicao,surdo
+magia:forma eterea,magia,Forma Etérea
+magia:dedo da morte,magia,Dedo da Morte
+magia:tempestade de fogo,magia,Tempestade de Fogo
+magia:jaula de forca,magia,Jaula de Força
+condicao:aprisionado,condicao,aprisionado
+magia:mansao magnifica,magia,Mansão Magnífica
+magia:miragem arcana,magia,Miragem Arcana
+magia:mudanca de plano,magia,Mudança de Plano
+magia:spray prismatico,magia,Spray Prismático
+magia:projetar imagem,magia,Projetar Imagem
+magia:regeneracao,magia,Regeneração
+magia:ressurreicao,magia,Ressurreição
+magia:inverter a gravidade,magia,Inverter a Gravidade
+magia:isolamento,magia,Isolamento
+magia:simulacro,magia,Simulacro
+magia:simbolo,magia,Símbolo
+magia:teletransporte,magia,Teletransporte
+magia:formas animais,magia,Formas Animais
+magia:campo antimagia,magia,Campo Antimagia
+magia:antipatia/simpatia,magia,Antipatia/Simpatia
+magia:clone,magia,Clone
+magia:controlar o clima,magia,Controlar o Clima
+magia:semiplano,magia,Semiplano
+magia:dominar monstro,magia,Dominar Monstro
+magia:terremoto,magia,Terremoto
+magia:enfraquecer o intelecto,magia,Enfraquecer o Intelecto
+magia:labia,magia,Lábia
+magia:aura sagrada,magia,Aura Sagrada
+magia:nuvem incendiaria,magia,Nuvem Incendiária
+magia:labirinto,magia,Labirinto
+magia:mente vazia,magia,Mente Vazia
+magia:palavra de poder: atordoar,magia,Palavra de Poder: Atordoar
+condicao:atordoado,condicao,atordoado
+magia:explosao solar,magia,Explosão Solar
+magia:projecao astral,magia,Projeção Astral
+magia:presciencia,magia,Presciência
+magia:portal,magia,Portal
+magia:aprisionamento,magia,Aprisionamento
+magia:cura completa em massa,magia,Cura Completa em Massa
+magia:chuva de meteoros,magia,Chuva de Meteoros
+magia:palavra de poder: matar,magia,Palavra de Poder: Matar
+magia:muralha prismatica,magia,Muralha Prismática
+magia:metamorfose completa,magia,Metamorfose Completa
+magia:tempestade da vinganca,magia,Tempestade da Vingança
+magia:parar o tempo,magia,Parar o Tempo
+magia:metamorfose verdadeira,magia,Metamorfose Verdadeira
+magia:ressurreicao verdadeira,magia,Ressurreição Verdadeira
+magia:sinistro,magia,Sinistro
+magia:desejo,magia,Desejo
+item_magico:armadura de adamante,item_magico,Armadura de Adamante
+tipo_de_item:armadura,tipo_de_item,armadura
+raridade:incomum,raridade,incomum
+item_magico:amuleto da saude,item_magico,Amuleto da Saúde
+tipo_de_item:item maravilhoso,tipo_de_item,item maravilhoso
+raridade:raro,raridade,raro
+espaco:amuleto,espaco,amuleto
+item_magico:amuleto contra deteccao e localizacao,item_magico,Amuleto contra Detecção e Localização
+item_magico:amuleto dos planos,item_magico,Amuleto dos Planos
+raridade:muito raro,raridade,muito raro
+item_magico:escudo animado,item_magico,Escudo Animado
+tipo_de_item:escudo,tipo_de_item,escudo
+item_magico:aparato do caranguejo,item_magico,Aparato do Caranguejo
+raridade:lendario,raridade,lendário
+item_magico:armadura da invulnerabilidade,item_magico,Armadura da Invulnerabilidade
+item_magico:armadura de resistencia,item_magico,Armadura de Resistência
+item_magico:armadura da vulnerabilidade,item_magico,Armadura da Vulnerabilidade
+item_magico:escudo apanha-flechas,item_magico,Escudo Apanha-Flechas
+item_magico:flecha assassina,item_magico,Flecha Assassina
+tipo_de_item:municao,tipo_de_item,munição
+item_magico:bolsa de feijoes,item_magico,Bolsa de Feijões
+item_magico:bolsa devoradora,item_magico,Bolsa Devoradora
+item_magico:bolsa de contencao,item_magico,Bolsa de Contenção
+item_magico:bolsa de truques,item_magico,Bolsa de Truques
+item_magico:conta de forca,item_magico,Conta de Força
+item_magico:cinto de forca do gigante das nuvens,item_magico,Cinto de Força do Gigante das Nuvens
+espaco:cinto,espaco,cinto
+item_magico:cinto dos anoes,item_magico,Cinto dos Anões
+item_magico:cinto de forca do gigante do fogo,item_magico,Cinto de Força do Gigante do Fogo
+item_magico:cinto de forca do gigante do gelo,item_magico,Cinto de Força do Gigante do Gelo
+item_magico:cinto de forca do gigante da colina,item_magico,Cinto de Força do Gigante da Colina
+item_magico:cinto de forca do gigante de pedra,item_magico,Cinto de Força do Gigante de Pedra
+item_magico:cinto de forca do gigante da tempestade,item_magico,Cinto de Força do Gigante da Tempestade
+item_magico:botas elficas,item_magico,Botas Élficas
+espaco:botas,espaco,botas
+item_magico:botas da levitacao,item_magico,Botas da Levitação
+item_magico:botas da velocidade,item_magico,Botas da Velocidade
+item_magico:botas de passos largos e saltos,item_magico,Botas de Passos Largos e Saltos
+item_magico:botas das terras invernais,item_magico,Botas das Terras Invernais
+item_magico:tigela de comandar elementais da agua,item_magico,Tigela de Comandar Elementais da Água
+item_magico:bracadeiras de arquearia,item_magico,Braçadeiras de Arquearia
+espaco:luvas,espaco,luvas
+item_magico:bracadeiras de defesa,item_magico,Braçadeiras de Defesa
+item_magico:braseiro de comandar elementais do fogo,item_magico,Braseiro de Comandar Elementais do Fogo
+item_magico:broche protetor,item_magico,Broche Protetor
+item_magico:vassoura voadora,item_magico,Vassoura Voadora
+item_magico:vela da invocacao,item_magico,Vela da Invocação
+item_magico:capa do charlatao,item_magico,Capa do Charlatão
+espaco:capa,espaco,capa
+item_magico:tapete voador,item_magico,Tapete Voador
+item_magico:incensario de controlar elementais do ar,item_magico,Incensário de Controlar Elementais do Ar
+item_magico:sino da abertura,item_magico,Sino da Abertura
+item_magico:diadema explosivo,item_magico,Diadema Explosivo
+espaco:cabeca,espaco,cabeca
+item_magico:manto da aranha,item_magico,Manto da Aranha
+item_magico:manto do deslocamento,item_magico,Manto do Deslocamento
+item_magico:manto elfico,item_magico,Manto Élfico
+item_magico:manto de protecao,item_magico,Manto de Proteção
+item_magico:manto do morcego,item_magico,Manto do Morcego
+item_magico:manto da arraia,item_magico,Manto da Arraia
+item_magico:bola de cristal,item_magico,Bola de Cristal
+item_magico:bola de cristal da leitura da mente,item_magico,Bola de Cristal da Leitura da Mente
+item_magico:bola de cristal da telepatia,item_magico,Bola de Cristal da Telepatia
+item_magico:bola de cristal da visao verdadeira,item_magico,Bola de Cristal da Visão Verdadeira
+item_magico:cubo de forca,item_magico,Cubo de Força
+item_magico:portao cubico,item_magico,Portão Cúbico
+item_magico:adaga venenosa,item_magico,Adaga Venenosa
+tipo_de_item:arma,tipo_de_item,arma
+item_magico:espada dancante,item_magico,Espada Dançante
+item_magico:decantador de agua infinita,item_magico,Decantador de Água Infinita
+item_magico:baralho das ilusoes,item_magico,Baralho das Ilusões
+item_magico:baralho das muitas coisas,item_magico,Baralho das Muitas Coisas
+item_magico:defensora,item_magico,Defensora
+item_magico:armadura demoniaca,item_magico,Armadura Demoníaca
+item_magico:grilhoes dimensionais,item_magico,Grilhões Dimensionais
+item_magico:cota de escamas de dragao,item_magico,Cota de Escamas de Dragão
+item_magico:matadora de dragoes,item_magico,Matadora de Dragões
+item_magico:po do desaparecimento,item_magico,Pó do Desaparecimento
+item_magico:po da secura,item_magico,Pó da Secura
+item_magico:po de espirro e engasgo,item_magico,Pó de Espirro e Engasgo
+item_magico:placas anas,item_magico,Placas Anãs
+item_magico:arremessador anao,item_magico,Arremessador Anão
+item_magico:aljava eficiente,item_magico,Aljava Eficiente
+item_magico:garrafa de efreeti,item_magico,Garrafa de Efreeti
+item_magico:gema elemental,item_magico,Gema Elemental
+item_magico:cota elfica,item_magico,Cota Élfica
+item_magico:garrafa fumegante,item_magico,Garrafa Fumegante
+item_magico:olhos do encanto,item_magico,Olhos do Encanto
+item_magico:olhos da visao minuciosa,item_magico,Olhos da Visão Minuciosa
+item_magico:olhos da aguia,item_magico,Olhos da Águia
+item_magico:pena magica,item_magico,Pena Mágica
+item_magico:figura de poder maravilhoso,item_magico,Figura de Poder Maravilhoso
+item_magico:lingua de fogo,item_magico,Língua de Fogo
+item_magico:barco dobravel,item_magico,Barco Dobrável
+item_magico:marca gelida,item_magico,Marca Gélida
+item_magico:manoplas de forca de ogro,item_magico,Manoplas de Força de Ogro
+item_magico:gema do brilho,item_magico,Gema do Brilho
+item_magico:gema da visao,item_magico,Gema da Visão
+item_magico:matadora de gigantes,item_magico,Matadora de Gigantes
+item_magico:couro batido encantado,item_magico,Couro Batido Encantado
+item_magico:luvas de apanhar projeteis,item_magico,Luvas de Apanhar Projéteis
+item_magico:luvas de natacao e escalada,item_magico,Luvas de Natação e Escalada
+item_magico:oculos da noite,item_magico,Óculos da Noite
+item_magico:martelo dos raios,item_magico,Martelo dos Raios
+item_magico:mochila pratica,item_magico,Mochila Prática
+item_magico:chapeu do disfarce,item_magico,Chapéu do Disfarce
+item_magico:faixa do intelecto,item_magico,Faixa do Intelecto
+item_magico:elmo do brilho,item_magico,Elmo do Brilho
+item_magico:elmo da compreensao de idiomas,item_magico,Elmo da Compreensão de Idiomas
+item_magico:elmo da telepatia,item_magico,Elmo da Telepatia
+item_magico:elmo do teletransporte,item_magico,Elmo do Teletransporte
+item_magico:vingador sagrado,item_magico,Vingador Sagrado
+item_magico:trompa da explosao,item_magico,Trompa da Explosão
+item_magico:trompa de valhalla,item_magico,Trompa de Valhalla
+item_magico:ferraduras do zefiro,item_magico,Ferraduras do Zéfiro
+item_magico:ferraduras da velocidade,item_magico,Ferraduras da Velocidade
+item_magico:bastao imovel,item_magico,Bastão Imóvel
+tipo_de_item:cetro,tipo_de_item,cetro
+item_magico:fortaleza instantanea,item_magico,Fortaleza Instantânea
+item_magico:pedra ioun,item_magico,Pedra Ioun
+espaco:carregado,espaco,carregado
+item_magico:faixas de ferro da prisao,item_magico,Faixas de Ferro da Prisão
+item_magico:frasco de ferro,item_magico,Frasco de Ferro
+item_magico:azagaia do relampago,item_magico,Azagaia do Relâmpago
+item_magico:lanterna da revelacao,item_magico,Lanterna da Revelação
+item_magico:lamina da sorte,item_magico,Lâmina da Sorte
+item_magico:maca da ruptura,item_magico,Maça da Ruptura
+item_magico:maca da punicao,item_magico,Maça da Punição
+item_magico:maca do terror,item_magico,Maça do Terror
+item_magico:manto de resistencia a magia,item_magico,Manto de Resistência à Magia
+item_magico:manual da saude corporal,item_magico,Manual da Saúde Corporal
+item_magico:manual do exercicio proveitoso,item_magico,Manual do Exercício Proveitoso
+item_magico:manual dos golens,item_magico,Manual dos Golens
+item_magico:manual da rapidez de acao,item_magico,Manual da Rapidez de Ação
+item_magico:pigmentos maravilhosos,item_magico,Pigmentos Maravilhosos
+item_magico:medalhao dos pensamentos,item_magico,Medalhão dos Pensamentos
+item_magico:espelho aprisionador,item_magico,Espelho Aprisionador
+item_magico:armadura de mithral,item_magico,Armadura de Mithral
+item_magico:colar da adaptacao,item_magico,Colar da Adaptação
+item_magico:colar de bolas de fogo,item_magico,Colar de Bolas de Fogo
+item_magico:colar de contas de oracao,item_magico,Colar de Contas de Oração
+item_magico:roubadora de nove vidas,item_magico,Roubadora de Nove Vidas
+item_magico:arco do juramento,item_magico,Arco do Juramento
+item_magico:oleo da etereidade,item_magico,Óleo da Etereidade
+tipo_de_item:pocao,tipo_de_item,poção
+item_magico:oleo da afiacao,item_magico,Óleo da Afiação
+item_magico:oleo escorregadio,item_magico,Óleo Escorregadio
+item_magico:orbe dos dragoes,item_magico,Orbe dos Dragões
+raridade:artefato,raridade,artefato
+item_magico:perola do poder,item_magico,Pérola do Poder
+item_magico:periapto da saude,item_magico,Periapto da Saúde
+item_magico:periapto contra veneno,item_magico,Periapto contra Veneno
+item_magico:periapto do fechamento de feridas,item_magico,Periapto do Fechamento de Feridas
+item_magico:filtro do amor,item_magico,Filtro do Amor
+item_magico:flauta assombrada,item_magico,Flauta Assombrada
+item_magico:flauta dos esgotos,item_magico,Flauta dos Esgotos
+item_magico:armadura de placas da etereidade,item_magico,Armadura de Placas da Etereidade
+item_magico:buraco portatil,item_magico,Buraco Portátil
+item_magico:pocao de amizade animal,item_magico,Poção de Amizade Animal
+item_magico:pocao de clarividencia,item_magico,Poção de Clarividência
+item_magico:pocao de escalada,item_magico,Poção de Escalada
+raridade:comum,raridade,comum
+item_magico:pocao de forca do gigante das nuvens,item_magico,Poção de Força do Gigante das Nuvens
+item_magico:pocao de diminuicao,item_magico,Poção de Diminuição
+item_magico:pocao de forca do gigante do fogo,item_magico,Poção de Força do Gigante do Fogo
+item_magico:pocao de voo,item_magico,Poção de Voo
+item_magico:pocao de forca do gigante do gelo,item_magico,Poção de Força do Gigante do Gelo
+item_magico:pocao de forma gasosa,item_magico,Poção de Forma Gasosa
+item_magico:pocao de cura maior,item_magico,Poção de Cura Maior
+item_magico:pocao de crescimento,item_magico,Poção de Crescimento
+item_magico:pocao de cura,item_magico,Poção de Cura
+item_magico:pocao de heroismo,item_magico,Poção de Heroísmo
+item_magico:pocao de forca do gigante da colina,item_magico,Poção de Força do Gigante da Colina
+item_magico:pocao de invisibilidade,item_magico,Poção de Invisibilidade
+item_magico:pocao de leitura da mente,item_magico,Poção de Leitura da Mente
+item_magico:pocao de veneno,item_magico,Poção de Veneno
+item_magico:pocao de resistencia,item_magico,Poção de Resistência
+item_magico:pocao de velocidade,item_magico,Poção de Velocidade
+item_magico:pocao de forca do gigante de pedra,item_magico,Poção de Força do Gigante de Pedra
+item_magico:pocao de forca do gigante da tempestade,item_magico,Poção de Força do Gigante da Tempestade
+item_magico:pocao de cura superior,item_magico,Poção de Cura Superior
+item_magico:pocao de cura suprema,item_magico,Poção de Cura Suprema
+item_magico:pocao de respiracao aquatica,item_magico,Poção de Respiração Aquática
+item_magico:unguento restaurador,item_magico,Unguento Restaurador
+item_magico:anel de influencia animal,item_magico,Anel de Influência Animal
+tipo_de_item:anel,tipo_de_item,anel
+espaco:anel,espaco,anel
+item_magico:anel de convocacao de djinni,item_magico,Anel de Convocação de Djinni
+item_magico:anel de comando elemental,item_magico,Anel de Comando Elemental
+item_magico:anel de evasao,item_magico,Anel de Evasão
+item_magico:anel de queda suave,item_magico,Anel de Queda Suave
+item_magico:anel de acao livre,item_magico,Anel de Ação Livre
+item_magico:anel de invisibilidade,item_magico,Anel de Invisibilidade
+item_magico:anel de salto,item_magico,Anel de Salto
+item_magico:anel de blindagem mental,item_magico,Anel de Blindagem Mental
+item_magico:anel de protecao,item_magico,Anel de Proteção
+item_magico:anel de regeneracao,item_magico,Anel de Regeneração
+item_magico:anel de resistencia,item_magico,Anel de Resistência
+item_magico:anel de estrelas cadentes,item_magico,Anel de Estrelas Cadentes
+item_magico:anel de armazenar magia,item_magico,Anel de Armazenar Magia
+item_magico:anel de reflexao de magia,item_magico,Anel de Reflexão de Magia
+item_magico:anel de natacao,item_magico,Anel de Natação
+item_magico:anel de telecinesia,item_magico,Anel de Telecinesia
+item_magico:anel do carneiro,item_magico,Anel do Carneiro
+item_magico:anel dos tres desejos,item_magico,Anel dos Três Desejos
+item_magico:anel do calor,item_magico,Anel do Calor
+item_magico:anel de andar sobre as aguas,item_magico,Anel de Andar sobre as Águas
+item_magico:anel de visao de raio x,item_magico,Anel de Visão de Raio X
+item_magico:tunica dos olhos,item_magico,Túnica dos Olhos
+item_magico:tunica das cores cintilantes,item_magico,Túnica das Cores Cintilantes
+item_magico:tunica das estrelas,item_magico,Túnica das Estrelas
+item_magico:tunica do arquimago,item_magico,Túnica do Arquimago
+item_magico:tunica dos itens uteis,item_magico,Túnica dos Itens Úteis
+item_magico:cetro da absorcao,item_magico,Cetro da Absorção
+item_magico:cetro do alerta,item_magico,Cetro do Alerta
+item_magico:cetro do poder senhorial,item_magico,Cetro do Poder Senhorial
+item_magico:cetro do dominio,item_magico,Cetro do Domínio
+item_magico:cetro da seguranca,item_magico,Cetro da Segurança
+item_magico:corda de escalada,item_magico,Corda de Escalada
+item_magico:corda de enredar,item_magico,Corda de Enredar
+item_magico:escaravelho de protecao,item_magico,Escaravelho de Proteção
+item_magico:cimitarra da velocidade,item_magico,Cimitarra da Velocidade
+item_magico:escudo de atracao de projeteis,item_magico,Escudo de Atração de Projéteis
+item_magico:sapatilhas de escalada da aranha,item_magico,Sapatilhas de Escalada da Aranha
+item_magico:cola soberana,item_magico,Cola Soberana
+item_magico:pergaminho de magia,item_magico,Pergaminho de Magia
+tipo_de_item:pergaminho,tipo_de_item,pergaminho
+item_magico:escudo guardiao de magia,item_magico,Escudo Guardião de Magia
+item_magico:esfera da aniquilacao,item_magico,Esfera da Aniquilação
+item_magico:cajado do encanto,item_magico,Cajado do Encanto
+tipo_de_item:cajado,tipo_de_item,cajado
+item_magico:cajado do fogo,item_magico,Cajado do Fogo
+item_magico:cajado do gelo,item_magico,Cajado do Gelo
+item_magico:cajado da cura,item_magico,Cajado da Cura
+item_magico:cajado do poder,item_magico,Cajado do Poder
+item_magico:cajado do golpe,item_magico,Cajado do Golpe
+item_magico:cajado dos insetos,item_magico,Cajado dos Insetos
+item_magico:cajado do mago,item_magico,Cajado do Mago
+item_magico:cajado da piton,item_magico,Cajado da Píton
+item_magico:cajado da floresta,item_magico,Cajado da Floresta
+item_magico:cajado do trovao e relampago,item_magico,Cajado do Trovão e Relâmpago
+item_magico:cajado do definhamento,item_magico,Cajado do Definhamento
+item_magico:pedra de controlar elementais da terra,item_magico,Pedra de Controlar Elementais da Terra
+item_magico:pedra da sorte,item_magico,Pedra da Sorte
+item_magico:lamina solar,item_magico,Lâmina Solar
+item_magico:espada roubadora de vida,item_magico,Espada Roubadora de Vida
+item_magico:espada afiada,item_magico,Espada Afiada
+item_magico:espada do ferimento,item_magico,Espada do Ferimento
+item_magico:talisma do bem puro,item_magico,Talismã do Bem Puro
+item_magico:talisma da esfera,item_magico,Talismã da Esfera
+item_magico:talisma do mal supremo,item_magico,Talismã do Mal Supremo
+item_magico:tomo do pensamento claro,item_magico,Tomo do Pensamento Claro
+item_magico:tomo da lideranca e influencia,item_magico,Tomo da Liderança e Influência
+item_magico:tomo da compreensao,item_magico,Tomo da Compreensão
+item_magico:tridente de comando de peixes,item_magico,Tridente de Comando de Peixes
+item_magico:solvente universal,item_magico,Solvente Universal
+item_magico:arma cruel,item_magico,Arma Cruel
+item_magico:espada vorpal,item_magico,Espada Vorpal
+item_magico:varinha da prisao,item_magico,Varinha da Prisão
+tipo_de_item:varinha,tipo_de_item,varinha
+item_magico:varinha de deteccao de inimigos,item_magico,Varinha de Detecção de Inimigos
+item_magico:varinha do medo,item_magico,Varinha do Medo
+item_magico:varinha de bolas de fogo,item_magico,Varinha de Bolas de Fogo
+item_magico:varinha de relampagos,item_magico,Varinha de Relâmpagos
+item_magico:varinha de deteccao de magia,item_magico,Varinha de Detecção de Magia
+item_magico:varinha de misseis magicos,item_magico,Varinha de Mísseis Mágicos
+item_magico:varinha de paralisia,item_magico,Varinha de Paralisia
+item_magico:varinha de metamorfose,item_magico,Varinha de Metamorfose
+item_magico:varinha dos segredos,item_magico,Varinha dos Segredos
+item_magico:varinha do mago de guerra,item_magico,Varinha do Mago de Guerra
+item_magico:varinha de teia,item_magico,Varinha de Teia
+item_magico:varinha das maravilhas,item_magico,Varinha das Maravilhas
+item_magico:poco dos muitos mundos,item_magico,Poço dos Muitos Mundos
+item_magico:leque do vento,item_magico,Leque do Vento
+item_magico:botas aladas,item_magico,Botas Aladas
+item_magico:asas de voo,item_magico,Asas de Voo
+item_magico:arma +n,item_magico,Arma +N
+item_magico:armadura +n,item_magico,Armadura +N
+item_magico:escudo +n,item_magico,Escudo +N
+item_magico:municao +n,item_magico,Munição +N
+monstro:aboleth,monstro,Aboleth
+tipo_de_criatura:aberration,tipo_de_criatura,Aberration
+tamanho:large,tamanho,Large
+ambiente:caves,ambiente,Caves
+ambiente:ocean,ambiente,Ocean
+ambiente:sewer,ambiente,Sewer
+ambiente:srd_plane-of-water,ambiente,Plane of Water
+ambiente:underworld,ambiente,Underworld
+monstro:acolyte,monstro,Acolyte
+tipo_de_criatura:humanoid,tipo_de_criatura,Humanoid
+tamanho:medium,tamanho,Medium
+ambiente:desert,ambiente,Desert
+ambiente:hills,ambiente,Hills
+ambiente:temple,ambiente,Temple
+ambiente:urban,ambiente,Urban
+monstro:adult black dragon,monstro,Adult Black Dragon
+tipo_de_criatura:dragon,tipo_de_criatura,Dragon
+tamanho:huge,tamanho,Huge
+ambiente:swamp,ambiente,Swamp or Marsh
+monstro:adult blue dragon,monstro,Adult Blue Dragon
+ambiente:coast,ambiente,Coast
+monstro:adult brass dragon,monstro,Adult Brass Dragon
+monstro:adult bronze dragon,monstro,Adult Bronze Dragon
+monstro:adult copper dragon,monstro,Adult Copper Dragon
+ambiente:mountain,ambiente,Mountain
+monstro:adult gold dragon,monstro,Adult Gold Dragon
+ambiente:forest,ambiente,Forest or Jungle
+ambiente:grassland,ambiente,Grassland or Plains
+ambiente:ruins,ambiente,Ruins
+ambiente:srd_astral-plane,ambiente,Astral Plane
+monstro:adult green dragon,monstro,Adult Green Dragon
+monstro:adult red dragon,monstro,Adult Red Dragon
+monstro:adult silver dragon,monstro,Adult Silver Dragon
+ambiente:srd_feywild,ambiente,Feywild
+monstro:adult white dragon,monstro,Adult White Dragon
+ambiente:arctic,ambiente,Arctic or Tundra
+monstro:air elemental,monstro,Air Elemental
+tipo_de_criatura:elemental,tipo_de_criatura,Elemental
+ambiente:laboratory,ambiente,Laboratory
+ambiente:srd_plane-of-air,ambiente,Plane of Air
+condicao:exaustao,condicao,exaustão
+condicao:agarrado,condicao,agarrado
+condicao:petrificado,condicao,petrificado
+monstro:ancient black dragon,monstro,Ancient Black Dragon
+tamanho:gargantuan,tamanho,Gargantuan
+monstro:ancient blue dragon,monstro,Ancient Blue Dragon
+monstro:ancient brass dragon,monstro,Ancient Brass Dragon
+monstro:ancient bronze dragon,monstro,Ancient Bronze Dragon
+monstro:ancient copper dragon,monstro,Ancient Copper Dragon
+monstro:ancient gold dragon,monstro,Ancient Gold Dragon
+monstro:ancient green dragon,monstro,Ancient Green Dragon
+monstro:ancient red dragon,monstro,Ancient Red Dragon
+monstro:ancient silver dragon,monstro,Ancient Silver Dragon
+monstro:ancient white dragon,monstro,Ancient White Dragon
+monstro:androsphinx,monstro,Androsphinx
+tipo_de_criatura:monstrosity,tipo_de_criatura,Monstrosity
+monstro:animated armor,monstro,Animated Armor
+tipo_de_criatura:construct,tipo_de_criatura,Construct
+monstro:ankheg,monstro,Ankheg
+monstro:ape,monstro,Ape
+tipo_de_criatura:beast,tipo_de_criatura,Beast
+monstro:archmage,monstro,Archmage
+monstro:assassin,monstro,Assassin
+monstro:awakened shrub,monstro,Awakened Shrub
+tipo_de_criatura:plant,tipo_de_criatura,Plant
+tamanho:small,tamanho,Small
+monstro:awakened tree,monstro,Awakened Tree
+monstro:axe beak,monstro,Axe Beak
+monstro:azer,monstro,Azer
+ambiente:srd_plane-of-fire,ambiente,Plane of Fire
+monstro:baboon,monstro,Baboon
+monstro:badger,monstro,Badger
+tamanho:tiny,tamanho,Tiny
+monstro:balor,monstro,Balor
+tipo_de_criatura:fiend,tipo_de_criatura,Fiend
+ambiente:srd_abyss,ambiente,The Abyss
+monstro:bandit,monstro,Bandit
+monstro:bandit captain,monstro,Bandit Captain
+monstro:barbed devil,monstro,Barbed Devil
+ambiente:srd_hell,ambiente,Hell
+monstro:basilisk,monstro,Basilisk
+ambiente:srd_plane-of-earth,ambiente,Plane of Earth
+monstro:bat,monstro,Bat
+monstro:bearded devil,monstro,Bearded Devil
+monstro:behir,monstro,Behir
+monstro:berserker,monstro,Berserker
+monstro:black bear,monstro,Black Bear
+monstro:black dragon wyrmling,monstro,Black Dragon Wyrmling
+monstro:black pudding,monstro,Black Pudding
+tipo_de_criatura:ooze,tipo_de_criatura,Ooze
+monstro:blink dog,monstro,Blink Dog
+tipo_de_criatura:fey,tipo_de_criatura,Fey
+monstro:blood hawk,monstro,Blood Hawk
+monstro:blue dragon wyrmling,monstro,Blue Dragon Wyrmling
+monstro:boar,monstro,Boar
+monstro:bone devil,monstro,Bone Devil
+monstro:brass dragon wyrmling,monstro,Brass Dragon Wyrmling
+monstro:bronze dragon wyrmling,monstro,Bronze Dragon Wyrmling
+monstro:brown bear,monstro,Brown Bear
+monstro:bugbear,monstro,Bugbear
+monstro:bulette,monstro,Bulette
+monstro:camel,monstro,Camel
+monstro:cat,monstro,Cat
+monstro:centaur,monstro,Centaur
+monstro:chain devil,monstro,Chain Devil
+monstro:chimera,monstro,Chimera
+monstro:chuul,monstro,Chuul
+monstro:clay golem,monstro,Clay Golem
+ambiente:lake,ambiente,Lake
+ambiente:shadowfell,ambiente,Shadowfell
+ambiente:srd_elysium,ambiente,Elysium
+ambiente:srd_ethereal-plane,ambiente,Ethereal Plane
+ambiente:srd_material-plane,ambiente,Material Plane
+ambiente:tob_badlands,ambiente,Badlands
+ambiente:tomb,ambiente,Tomb
+monstro:cloaker,monstro,Cloaker
+monstro:cloud giant,monstro,Cloud Giant
+tipo_de_criatura:giant,tipo_de_criatura,Giant
+monstro:cockatrice,monstro,Cockatrice
+monstro:commoner,monstro,Commoner
+monstro:constrictor snake,monstro,Constrictor Snake
+monstro:copper dragon wyrmling,monstro,Copper Dragon Wyrmling
+monstro:couatl,monstro,Couatl
+tipo_de_criatura:celestial,tipo_de_criatura,Celestial
+monstro:crab,monstro,Crab
+monstro:crocodile,monstro,Crocodile
+monstro:cult fanatic,monstro,Cult Fanatic
+monstro:cultist,monstro,Cultist
+monstro:darkmantle,monstro,Darkmantle
+monstro:death dog,monstro,Death Dog
+monstro:deep gnome (svirfneblin),monstro,Deep Gnome (Svirfneblin)
+monstro:deer,monstro,Deer
+monstro:deva,monstro,Deva
+monstro:dire wolf,monstro,Dire Wolf
+monstro:djinni,monstro,Djinni
+monstro:donkey,monstro,Donkey
+monstro:doppelganger,monstro,Doppelganger
+monstro:draft horse,monstro,Draft Horse
+monstro:dragon turtle,monstro,Dragon Turtle
+monstro:dretch,monstro,Dretch
+monstro:drider,monstro,Drider
+monstro:drow,monstro,Drow
+monstro:druid,monstro,Druid
+monstro:dryad,monstro,Dryad
+monstro:duergar,monstro,Duergar
+monstro:dust mephit,monstro,Dust Mephit
+monstro:eagle,monstro,Eagle
+monstro:earth elemental,monstro,Earth Elemental
+monstro:efreeti,monstro,Efreeti
+monstro:elephant,monstro,Elephant
+"monstro:elf, drow",monstro,"Elf, Drow"
+monstro:elk,monstro,Elk
+monstro:erinyes,monstro,Erinyes
+monstro:ettercap,monstro,Ettercap
+monstro:ettin,monstro,Ettin
+monstro:fire elemental,monstro,Fire Elemental
+monstro:fire giant,monstro,Fire Giant
+monstro:flesh golem,monstro,Flesh Golem
+monstro:flying snake,monstro,Flying Snake
+monstro:flying sword,monstro,Flying Sword
+monstro:frog,monstro,Frog
+monstro:frost giant,monstro,Frost Giant
+monstro:gargoyle,monstro,Gargoyle
+monstro:gelatinous cube,monstro,Gelatinous Cube
+monstro:ghast,monstro,Ghast
+tipo_de_criatura:undead,tipo_de_criatura,Undead
+monstro:ghost,monstro,Ghost
+monstro:ghoul,monstro,Ghoul
+monstro:giant ape,monstro,Giant Ape
+monstro:giant badger,monstro,Giant Badger
+monstro:giant bat,monstro,Giant Bat
+monstro:giant boar,monstro,Giant Boar
+monstro:giant centipede,monstro,Giant Centipede
+monstro:giant constrictor snake,monstro,Giant Constrictor Snake
+monstro:giant crab,monstro,Giant Crab
+monstro:giant crocodile,monstro,Giant Crocodile
+monstro:giant eagle,monstro,Giant Eagle
+monstro:giant elk,monstro,Giant Elk
+monstro:giant fire beetle,monstro,Giant Fire Beetle
+monstro:giant frog,monstro,Giant Frog
+monstro:giant goat,monstro,Giant Goat
+monstro:giant hyena,monstro,Giant Hyena
+monstro:giant lizard,monstro,Giant Lizard
+monstro:giant octopus,monstro,Giant Octopus
+monstro:giant owl,monstro,Giant Owl
+monstro:giant poisonous snake,monstro,Giant Poisonous Snake
+monstro:giant rat,monstro,Giant Rat
+monstro:giant rat (diseased),monstro,Giant Rat (Diseased)
+monstro:giant scorpion,monstro,Giant Scorpion
+monstro:giant sea horse,monstro,Giant Sea Horse
+monstro:giant shark,monstro,Giant Shark
+monstro:giant spider,monstro,Giant Spider
+monstro:giant toad,monstro,Giant Toad
+monstro:giant vulture,monstro,Giant Vulture
+monstro:giant wasp,monstro,Giant Wasp
+monstro:giant weasel,monstro,Giant Weasel
+monstro:giant wolf spider,monstro,Giant Wolf Spider
+monstro:gibbering mouther,monstro,Gibbering Mouther
+monstro:glabrezu,monstro,Glabrezu
+monstro:gladiator,monstro,Gladiator
+monstro:gnoll,monstro,Gnoll
+"monstro:gnome, deep (svirfneblin)",monstro,"Gnome, Deep (Svirfneblin)"
+monstro:goat,monstro,Goat
+monstro:goblin,monstro,Goblin
+monstro:gold dragon wyrmling,monstro,Gold Dragon Wyrmling
+monstro:gorgon,monstro,Gorgon
+monstro:gray ooze,monstro,Gray Ooze
+monstro:green dragon wyrmling,monstro,Green Dragon Wyrmling
+monstro:green hag,monstro,Green Hag
+monstro:grick,monstro,Grick
+monstro:griffon,monstro,Griffon
+monstro:grimlock,monstro,Grimlock
+monstro:guard,monstro,Guard
+monstro:guardian naga,monstro,Guardian Naga
+monstro:gynosphinx,monstro,Gynosphinx
+monstro:half-red dragon veteran,monstro,Half-Red Dragon Veteran
+monstro:harpy,monstro,Harpy
+monstro:hawk,monstro,Hawk
+monstro:hell hound,monstro,Hell Hound
+monstro:hezrou,monstro,Hezrou
+monstro:hill giant,monstro,Hill Giant
+monstro:hippogriff,monstro,Hippogriff
+monstro:hobgoblin,monstro,Hobgoblin
+monstro:homunculus,monstro,Homunculus
+monstro:horned devil,monstro,Horned Devil
+monstro:hunter shark,monstro,Hunter Shark
+monstro:hydra,monstro,Hydra
+monstro:hyena,monstro,Hyena
+monstro:ice devil,monstro,Ice Devil
+monstro:ice mephit,monstro,Ice Mephit
+monstro:imp,monstro,Imp
+monstro:invisible stalker,monstro,Invisible Stalker
+monstro:iron golem,monstro,Iron Golem
+monstro:jackal,monstro,Jackal
+monstro:killer whale,monstro,Killer Whale
+monstro:knight,monstro,Knight
+monstro:kobold,monstro,Kobold
+monstro:kraken,monstro,Kraken
+monstro:lamia,monstro,Lamia
+monstro:lemure,monstro,Lemure
+monstro:lich,monstro,Lich
+monstro:lion,monstro,Lion
+monstro:lizard,monstro,Lizard
+monstro:lizardfolk,monstro,Lizardfolk
+monstro:mage,monstro,Mage
+monstro:magma mephit,monstro,Magma Mephit
+monstro:magmin,monstro,Magmin
+monstro:mammoth,monstro,Mammoth
+monstro:manticore,monstro,Manticore
+monstro:marilith,monstro,Marilith
+monstro:mastiff,monstro,Mastiff
+monstro:medusa,monstro,Medusa
+monstro:merfolk,monstro,Merfolk
+monstro:merrow,monstro,Merrow
+monstro:mimic,monstro,Mimic
+monstro:minotaur,monstro,Minotaur
+monstro:minotaur skeleton,monstro,Minotaur Skeleton
+monstro:mule,monstro,Mule
+monstro:mummy,monstro,Mummy
+monstro:mummy lord,monstro,Mummy Lord
+monstro:nalfeshnee,monstro,Nalfeshnee
+monstro:night hag,monstro,Night Hag
+monstro:nightmare,monstro,Nightmare
+monstro:noble,monstro,Noble
+monstro:ochre jelly,monstro,Ochre Jelly
+monstro:octopus,monstro,Octopus
+monstro:ogre,monstro,Ogre
+monstro:ogre zombie,monstro,Ogre Zombie
+monstro:oni,monstro,Oni
+monstro:orc,monstro,Orc
+monstro:otyugh,monstro,Otyugh
+monstro:owl,monstro,Owl
+monstro:owlbear,monstro,Owlbear
+monstro:panther,monstro,Panther
+monstro:pegasus,monstro,Pegasus
+monstro:phase spider,monstro,Phase Spider
+monstro:pit fiend,monstro,Pit Fiend
+monstro:planetar,monstro,Planetar
+monstro:plesiosaurus,monstro,Plesiosaurus
+monstro:poisonous snake,monstro,Poisonous Snake
+monstro:polar bear,monstro,Polar Bear
+monstro:pony,monstro,Pony
+monstro:priest,monstro,Priest
+monstro:pseudodragon,monstro,Pseudodragon
+monstro:purple worm,monstro,Purple Worm
+monstro:quasit,monstro,Quasit
+monstro:quipper,monstro,Quipper
+monstro:rakshasa,monstro,Rakshasa
+monstro:rat,monstro,Rat
+monstro:raven,monstro,Raven
+monstro:red dragon wyrmling,monstro,Red Dragon Wyrmling
+monstro:reef shark,monstro,Reef Shark
+monstro:remorhaz,monstro,Remorhaz
+monstro:rhinoceros,monstro,Rhinoceros
+monstro:riding horse,monstro,Riding Horse
+monstro:roc,monstro,Roc
+monstro:roper,monstro,Roper
+monstro:rug of smothering,monstro,Rug of Smothering
+monstro:rust monster,monstro,Rust Monster
+monstro:saber-toothed tiger,monstro,Saber-Toothed Tiger
+monstro:sahuagin,monstro,Sahuagin
+monstro:salamander,monstro,Salamander
+monstro:satyr,monstro,Satyr
+monstro:scorpion,monstro,Scorpion
+monstro:scout,monstro,Scout
+monstro:sea hag,monstro,Sea Hag
+monstro:sea horse,monstro,Sea Horse
+monstro:shadow,monstro,Shadow
+monstro:shambling mound,monstro,Shambling Mound
+monstro:shield guardian,monstro,Shield Guardian
+monstro:shrieker,monstro,Shrieker
+monstro:silver dragon wyrmling,monstro,Silver Dragon Wyrmling
+monstro:skeleton,monstro,Skeleton
+monstro:solar,monstro,Solar
+monstro:specter,monstro,Specter
+monstro:spider,monstro,Spider
+monstro:spirit naga,monstro,Spirit Naga
+monstro:sprite,monstro,Sprite
+monstro:spy,monstro,Spy
+monstro:steam mephit,monstro,Steam Mephit
+monstro:stirge,monstro,Stirge
+monstro:stone giant,monstro,Stone Giant
+monstro:stone golem,monstro,Stone Golem
+monstro:storm giant,monstro,Storm Giant
+monstro:succubus/incubus,monstro,Succubus/Incubus
+monstro:swarm of bats,monstro,Swarm of Bats
+monstro:swarm of beetles,monstro,Swarm of Beetles
+monstro:swarm of centipedes,monstro,Swarm of Centipedes
+monstro:swarm of insects,monstro,Swarm of Insects
+monstro:swarm of poisonous snakes,monstro,Swarm of Poisonous Snakes
+monstro:swarm of quippers,monstro,Swarm of Quippers
+monstro:swarm of rats,monstro,Swarm of Rats
+monstro:swarm of ravens,monstro,Swarm of Ravens
+monstro:swarm of spiders,monstro,Swarm of Spiders
+monstro:swarm of wasps,monstro,Swarm of Wasps
+monstro:tarrasque,monstro,Tarrasque
+monstro:thug,monstro,Thug
+monstro:tiger,monstro,Tiger
+monstro:treant,monstro,Treant
+monstro:tribal warrior,monstro,Tribal Warrior
+monstro:triceratops,monstro,Triceratops
+monstro:troll,monstro,Troll
+monstro:tyrannosaurus rex,monstro,Tyrannosaurus Rex
+monstro:unicorn,monstro,Unicorn
+monstro:vampire,monstro,Vampire
+monstro:vampire spawn,monstro,Vampire Spawn
+monstro:veteran,monstro,Veteran
+monstro:violet fungus,monstro,Violet Fungus
+monstro:vrock,monstro,Vrock
+monstro:vulture,monstro,Vulture
+monstro:warhorse,monstro,Warhorse
+monstro:warhorse skeleton,monstro,Warhorse Skeleton
+monstro:water elemental,monstro,Water Elemental
+monstro:weasel,monstro,Weasel
+monstro:werebear,monstro,Werebear
+monstro:wereboar,monstro,Wereboar
+monstro:wererat,monstro,Wererat
+monstro:weretiger,monstro,Weretiger
+monstro:werewolf,monstro,Werewolf
+monstro:white dragon wyrmling,monstro,White Dragon Wyrmling
+monstro:wight,monstro,Wight
+monstro:will-o'-wisp,monstro,Will-o'-Wisp
+monstro:winter wolf,monstro,Winter Wolf
+monstro:wolf,monstro,Wolf
+monstro:worg,monstro,Worg
+monstro:wraith,monstro,Wraith
+monstro:wyvern,monstro,Wyvern
+monstro:xorn,monstro,Xorn
+monstro:young black dragon,monstro,Young Black Dragon
+monstro:young blue dragon,monstro,Young Blue Dragon
+monstro:young brass dragon,monstro,Young Brass Dragon
+monstro:young bronze dragon,monstro,Young Bronze Dragon
+monstro:young copper dragon,monstro,Young Copper Dragon
+monstro:young gold dragon,monstro,Young Gold Dragon
+monstro:young green dragon,monstro,Young Green Dragon
+monstro:young red dragon,monstro,Young Red Dragon
+monstro:young silver dragon,monstro,Young Silver Dragon
+monstro:young white dragon,monstro,Young White Dragon
+monstro:zombie,monstro,Zombie

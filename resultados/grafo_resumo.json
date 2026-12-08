@@ -1,0 +1,55 @@
+{
+ "nos": 1040,
+ "nos_por_tipo": {
+  "monstro": 325,
+  "magia": 319,
+  "item_magico": 255,
+  "ambiente": 31,
+  "condicao": 19,
+  "tipo_de_criatura": 14,
+  "tipo_de_dano": 13,
+  "classe": 12,
+  "tipo_de_item": 11,
+  "escola": 8,
+  "espaco": 8,
+  "efeito": 7,
+  "salvaguarda": 6,
+  "raridade": 6,
+  "tamanho": 6
+ },
+ "entidades": 911,
+ "arestas": 6059,
+ "arestas_por_relacao": {
+  "vive_em": 1638,
+  "conjurada_por": 828,
+  "causa": 679,
+  "imune_a_condicao": 339,
+  "do_tipo_de_criatura": 325,
+  "do_tamanho": 325,
+  "da_escola": 319,
+  "tem_efeito": 319,
+  "do_tipo": 255,
+  "da_raridade": 255,
+  "resiste_a": 242,
+  "imune_a": 215,
+  "pede_salvaguarda": 118,
+  "veste_em": 82,
+  "conjura": 60,
+  "impoe": 44,
+  "vulneravel_a": 16
+ },
+ "arestas_entre_entidades": 888,
+ "isolados": 5,
+ "componentes": 6,
+ "maior_componente": 1035,
+ "grau_das_entidades": {
+  "minimo": 0,
+  "mediana": 5,
+  "maximo": 204,
+  "medio": 7.41
+ },
+ "pares_ligados_por_um_conceito": {
+  "magia–tipo_de_dano–monstro": 4452,
+  "magia–condicao–monstro": 1173
+ }
+}

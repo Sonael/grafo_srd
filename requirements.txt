@@ -1,0 +1,11 @@
+# Ambiente do projeto (Python 3.10+). PyTorch na versão só de CPU: o grafo
+# tem cerca de mil nós e treina em segundos.
+--extra-index-url https://download.pytorch.org/whl/cpu
+numpy
+pandas
+scikit-learn
+networkx
+gensim
+torch
+torch_geometric
+matplotlib

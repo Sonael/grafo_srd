@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+# O artigo e o pôster (e os geradores deles) são entregues à parte
+relatorio/
+poster/
